@@ -1,0 +1,10 @@
+void main() {
+  String poem = """
+1. Twinkle, twinkle, little star, 
+2.   How I wonder what you are! 
+3.          Up above the world so high, 
+4.          Like a diamond in the sky. 
+5. Twinkle, twinkle, little star, 
+6.   How I wonder what you are""";
+print(poem);
+}
